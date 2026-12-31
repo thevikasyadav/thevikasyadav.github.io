@@ -1,0 +1,2 @@
+# Vikas Yadav — Portfolio
+Upload index.html to the root of the public repository thevikasyadav.github.io. In Settings > Pages, select Deploy from a branch, main, / (root), and Save. No dependencies or build step. Open index.html locally to preview. Edit the example project cards, toolkit, biography, and contact details before publishing. The VY monogram is an original CSS graphic, not a personal photo.
